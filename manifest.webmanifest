@@ -1,0 +1,38 @@
+{
+ "id": "./",
+ "name": "Carga · material da área",
+ "short_name": "Carga",
+ "description": "O que entrou, o que saiu, o que está no depósito e com cada pessoa. Guias, cautelas, colar texto, foto e perguntar. Offline e sigiloso.",
+ "lang": "pt-BR",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#F2F0EA",
+ "theme_color": "#1F3350",
+ "categories": [
+  "productivity",
+  "business"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
